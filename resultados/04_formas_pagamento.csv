@@ -1,0 +1,5 @@
+forma_pagamento,pedidos,valor_total_pago,pct_pedidos
+credit_card,74304,12101094.88,77.02
+boleto,19191,2769932.58,19.89
+voucher,3679,343013.19,3.81
+debit_card,1485,208421.12,1.54
